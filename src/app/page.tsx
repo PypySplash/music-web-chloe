@@ -2,64 +2,57 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <div className="space-y-12">
+      <section className="text-center space-y-4">
+        <h1 className="text-4xl font-bold text-gray-900">歡迎來到我的音樂教室</h1>
+        <p className="text-xl text-gray-600">專業鋼琴、小提琴、大提琴教學</p>
+      </section>
+
+      <section className="grid md:grid-cols-2 gap-8 items-center">
+        <div className="space-y-4">
+          <h2 className="text-2xl font-bold text-gray-800">關於我</h2>
+          <p className="text-gray-600 leading-relaxed">
+            你好，我是[您的名字]。我有超過10年的音樂教學經驗，畢業於[您的學校]。
+            我致力於培養學生對音樂的熱愛，並提供紮實的技巧訓練。
+            無論你是初學者還是想要精進琴藝，我都歡迎你的加入。
           </p>
+          <div className="space-y-2">
+            <h3 className="font-semibold text-gray-800">經歷與背景：</h3>
+            <ul className="list-disc list-inside text-gray-600">
+              <li>某某音樂大學 鋼琴演奏碩士</li>
+              <li>曾任某某樂團 首席大提琴手</li>
+              <li>多次指導學生獲得國內外音樂比賽獎項</li>
+            </ul>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="relative h-64 md:h-96 rounded-lg overflow-hidden shadow-lg bg-gray-200">
+          {/* Replace with your photo */}
+          <div className="absolute inset-0 flex items-center justify-center text-gray-500">
+            [個人照片 placeholder]
+          </div>
         </div>
-      </main>
+      </section>
+
+      <section className="bg-gray-50 p-8 rounded-lg shadow-sm">
+        <h2 className="text-2xl font-bold text-gray-800 mb-6 text-center">為什麼選擇我的課程？</h2>
+        <div className="grid md:grid-cols-3 gap-6">
+          <div className="text-center space-y-2">
+            <div className="text-4xl">🎵</div>
+            <h3 className="font-semibold text-lg">客製化教學</h3>
+            <p className="text-gray-600 text-sm">針對每位學生的程度與目標，量身打造專屬課程。</p>
+          </div>
+          <div className="text-center space-y-2">
+            <div className="text-4xl">🏆</div>
+            <h3 className="font-semibold text-lg">豐富演出經驗</h3>
+            <p className="text-gray-600 text-sm">定期舉辦學生發表會，提供舞台展現學習成果。</p>
+          </div>
+          <div className="text-center space-y-2">
+            <div className="text-4xl">❤️</div>
+            <h3 className="font-semibold text-lg">耐心指導</h3>
+            <p className="text-gray-600 text-sm">著重基礎訓練與音樂性培養，讓學習過程充滿樂趣。</p>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
